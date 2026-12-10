@@ -1,6 +1,7 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: white;
+  background-color:#e8f5e9;
+ color: #222222;
   margin: 20px;
 }
 h1, h2, h3 {
@@ -8,12 +9,25 @@ h1, h2, h3 {
 }
 
 nav a {
-  color: green;
+   background-color: #0a7a2f;
+   padding: 10px;
+}
+nav a {
+  color: white;
   margin-right: 15px;
+  text-decoration: none;
 }
 img {
   width: 300px;
+    border: 3px solid #0a7a2f;
 }
 video {
   width: 400px;
+   border: 3px solid #0a7a2f;
+}
+footer {
+  background-color: #0a7a2f;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
 }
